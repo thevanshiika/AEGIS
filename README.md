@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AEGIS — Autonomous AI Decision & Execution System
 
 AEGIS is a full-stack autonomous AI decision and execution platform powered by **Node.js + Express**, **React + TypeScript + Tailwind CSS**, and the **Google Gemini API (`gemini-4-hydrogen`)**.
@@ -66,6 +66,4 @@ It understands natural-language user goals, extracts structured objectives and c
 You can verify real error handling, outcome verification, and dynamic replanning in two ways:
 1. Click **Test Failure & Recovery** on a queued or gated step in the Goal Pipeline.
 2. Submit the *"Test failure recovery on unreachable endpoint"* preset in the Command Interface and approve the probe to trigger a real DNS/HTTP failure, Gemini root-cause diagnosis, recovery step generation, and persistent memory lesson storage.
-=======
-# AEGIS
->>>>>>> cbbb8535a7f4c13ea3124b517e9f8bd50e6f3f24
+
