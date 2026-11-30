@@ -1,0 +1,6 @@
+{
+  "name": "AEGIS — Autonomous AI Decision & Execution System",
+  "description": "Autonomous AI agent that understands user goals, prioritizes tasks under constraints, executes permission-checked tools, verifies outcomes, and adapts plans on failure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
